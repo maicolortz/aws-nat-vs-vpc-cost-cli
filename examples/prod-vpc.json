@@ -1,0 +1,12 @@
+{
+  "region": "us-east-1",
+  "hoursPerMonth": 730,
+  "natGateways": 3,
+  "availabilityZones": 3,
+  "s3AndDynamoGbPerMonth": 48000,
+  "otherAwsApiGbPerMonth": 18000,
+  "externalInternetGbPerMonth": 6500,
+  "interfaceEndpointServices": 2,
+  "crossAzGbPerMonth": 25000,
+  "publicInternetEgressGbPerMonth": 22000
+}

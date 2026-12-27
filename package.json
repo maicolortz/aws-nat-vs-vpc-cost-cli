@@ -1,0 +1,34 @@
+{
+  "name": "aws-nat-vs-vpc-cost-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI comparing AWS NAT Gateway data processing bills against VPC Gateway/Interface Endpoints, cross-AZ transfer, and CloudFront egress.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "aws-nat-vs-vpc-cost-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "aws",
+    "finops",
+    "nat-gateway",
+    "vpc-endpoint",
+    "egress",
+    "cloud-cost",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/aws-network-billshock/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/aws-nat-vs-vpc-cost-cli.git"
+  },
+  "dependencies": {}
+}
